@@ -31,6 +31,7 @@ export default function Footer() {
                 ["Configurador 3D", "#configurador"],
                 ["Proceso", "#proceso"],
                 ["Casos de Uso", "#casos"],
+                ["Blog", "/blog"],
                 ["Cotizar", "#cotizar"],
               ].map(([label, href]) => (
                 <li key={href}>
