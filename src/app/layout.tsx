@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Outfit, Libre_Baskerville } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import "./globals.css";
 
@@ -66,6 +67,7 @@ export default function RootLayout({
         className={`${outfit.variable} ${libre.variable} font-body antialiased bg-dark text-body`}
       >
         <ErrorBoundary>{children}</ErrorBoundary>
+        <SpeedInsights />
       </body>
     </html>
   );
