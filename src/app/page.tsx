@@ -7,6 +7,7 @@ import Process from "@/components/Process";
 import UseCases from "@/components/UseCases";
 import QuoteForm from "@/components/QuoteForm";
 import FactoryGallery from "@/components/FactoryGallery";
+import BlogPreview from "@/components/BlogPreview";
 import Trust from "@/components/Trust";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -38,6 +39,7 @@ export default function Home() {
         <UseCases />
         <QuoteForm />
         <FactoryGallery />
+        <BlogPreview />
         <Trust />
       </main>
       <Footer />

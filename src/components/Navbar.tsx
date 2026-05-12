@@ -9,6 +9,7 @@ const navLinks = [
   { href: "#configurador", label: "Configurador 3D" },
   { href: "#proceso", label: "Proceso" },
   { href: "#casos", label: "Casos de Uso" },
+  { href: "/blog", label: "Blog" },
   { href: "#cotizar", label: "Cotizar" },
 ];
 
