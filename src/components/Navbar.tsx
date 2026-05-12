@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 const navLinks = [
@@ -31,10 +32,19 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-3">
-          <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
-            <span className="font-heading font-bold text-white text-lg">AT</span>
-          </div>
+        <a
+          href="#"
+          className="flex items-center gap-3"
+          aria-label="All Trade Steel — inicio"
+        >
+          <Image
+            src="/att-isotipo.png"
+            alt="All Trade Technology"
+            width={40}
+            height={40}
+            priority
+            className="w-10 h-10 object-contain"
+          />
           <div className="hidden sm:block">
             <span className="font-heading font-semibold text-white text-sm tracking-widest">
               ALL TRADE STEEL
