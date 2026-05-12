@@ -29,6 +29,24 @@ export const metadata: Metadata = {
       "Naves industriales de alma llena pre-ingenierizadas e importadas desde China. Co-diseño, importación y entrega.",
     type: "website",
     locale: "es_AR",
+    siteName: "All Trade Steel",
+    url: "https://alltradesteel.com",
+    images: [
+      {
+        url: "https://alltradesteel.com/icon-512.png",
+        width: 512,
+        height: 512,
+        alt: "All Trade Technology",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["https://alltradesteel.com/icon-512.png"],
+  },
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/icon-512.png",
   },
 };
 

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
@@ -7,14 +8,18 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center">
-                <span className="font-heading font-bold text-white text-lg">AT</span>
-              </div>
-              <span className="font-heading font-semibold text-white text-sm tracking-widest">
-                ALL TRADE STEEL
-              </span>
+            <div className="mb-5">
+              <Image
+                src="/att-logo-lockup.png"
+                alt="All Trade Technology"
+                width={180}
+                height={144}
+                className="h-auto w-[140px]"
+              />
             </div>
+            <p className="text-xs font-heading font-medium tracking-widest text-accent uppercase mb-3">
+              All Trade Steel
+            </p>
             <p className="text-body/50 font-body text-sm max-w-md leading-relaxed">
               La nueva era de la infraestructura industrial. Naves de alma llena pre-ingenierizadas,
               importadas y entregadas en tu predio.
