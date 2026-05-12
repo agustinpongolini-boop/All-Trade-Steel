@@ -9,6 +9,7 @@ export interface Article {
   published: boolean;
   author: string;
   content: string;
+  image?: string;
   faq?: { question: string; answer: string }[];
 }
 
@@ -920,6 +921,7 @@ La chapa T101 resuelve lo básico a bajo costo. El panel sándwich es una invers
     tags: ["logística", "depósito", "warehouse", "racks", "muelles"],
     published: true,
     author: "Equipo All Trade Steel",
+    image: "/blog/galpon-logistico-centro-distribucion.jpg",
     content: `## El boom logístico en Argentina
 
 El crecimiento del e-commerce y la expansión de operadores 3PL (third-party logistics) generaron una demanda sostenida de superficie cubierta logística en Argentina. Solo en el AMBA, los principales operadores incorporaron más de 800.000 m² de centros de distribución entre 2023 y 2025, según datos de consultoras especializadas en real estate industrial.
@@ -1126,6 +1128,7 @@ Un galpón logístico no es solo metros cuadrados. La altura libre, las luces, e
     tags: ["avicultura", "granja", "pollos", "ventilación", "SENASA"],
     published: true,
     author: "Equipo All Trade Steel",
+    image: "/blog/naves-avicolas-pollos-engorde-postura.jpg",
     content: `## El sector avícola argentino
 
 Argentina es el quinto productor mundial de carne aviar y uno de los principales exportadores. La producción se concentra en Entre Ríos (más del 50 % del total nacional), Buenos Aires, Santa Fe y Córdoba. El consumo interno per cápita supera los 47 kg/año, uno de los más altos del mundo.
@@ -1349,6 +1352,7 @@ La avicultura moderna no perdona errores de diseño. Una nave bien planteada (es
     tags: ["tambo", "lácteos", "ordeñe", "free stall", "frío"],
     published: true,
     author: "Equipo All Trade Steel",
+    image: "/blog/tambos-plantas-lacteas-galpon.jpg",
     content: `## La cuenca láctea argentina y su modernización
 
 La producción láctea argentina se concentra en tres cuencas: Santa Fe central, Córdoba y Buenos Aires (zonas norte y oeste). Hay aproximadamente 9.500 tambos en producción, con una tendencia clara: cae el número de tambos pero aumenta su tamaño promedio. La escala mínima viable hoy ronda las 200 vacas en ordeñe, frente a las 80–100 vacas que eran rentables hace dos décadas.
@@ -1554,6 +1558,7 @@ El sector lácteo necesita estructuras pensadas para higiene y eficiencia animal
     tags: ["frigorífico", "cámara de frío", "panel PIR", "aislación", "frío"],
     published: true,
     author: "Equipo All Trade Steel",
+    image: "/blog/frigorificos-camaras-frio-nave.jpg",
     content: `## El cold storage como infraestructura crítica
 
 La cadena de frío es uno de los segmentos de infraestructura logística que más creció en Argentina en los últimos años. El impulso vino de tres frentes: la expansión del e-commerce alimentario, la consolidación de operadores 3PL especializados en frío y la modernización de la industria frigorífica exportadora (carne, pescado, lácteos, frutas).
@@ -1786,6 +1791,7 @@ Las cámaras de frío son una de las aplicaciones técnicamente más exigentes d
     tags: ["agroindustria", "acopio", "granos", "alimentos balanceados", "silos"],
     published: true,
     author: "Equipo All Trade Steel",
+    image: "/blog/plantas-agroindustriales-acopio-granos.jpg",
     content: `## La agroindustria como motor de demanda
 
 Argentina es el tercer exportador mundial de granos y derivados. Soja, maíz, trigo, girasol, sorgo y cebada generan exportaciones por más de USD 30.000 millones por año. La cadena agroindustrial necesita infraestructura: acopios rurales, plantas de procesamiento, plantas de alimentos balanceados, aceiteras, malterías, plantas de bioenergía.
@@ -2001,6 +2007,7 @@ Las naves agroindustriales requieren diseño específico por las cargas de grane
     tags: ["taller", "metalmecánico", "puente grúa", "vigas carrileras", "ménsulas"],
     published: true,
     author: "Equipo All Trade Steel",
+    image: "/blog/talleres-metalmecanicos-puente-grua.jpg",
     content: `## El taller con puente grúa: estructura y proceso son uno solo
 
 Los talleres metalmecánicos, plantas de fabricación de equipos, talleres ferroviarios, talleres mineros y plantas de mantenimiento industrial tienen un denominador común: necesitan mover piezas pesadas. Y para mover piezas pesadas adentro de la nave, hay un solo sistema realmente eficiente: el puente grúa.

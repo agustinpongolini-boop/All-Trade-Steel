@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -39,11 +40,24 @@ export async function generateMetadata({
       tags: article.tags,
       siteName: "All Trade Steel",
       url: `https://alltradesteel.com/blog/${article.slug}`,
+      images: article.image
+        ? [
+            {
+              url: `https://alltradesteel.com${article.image}`,
+              width: 1600,
+              height: 900,
+              alt: article.title,
+            },
+          ]
+        : undefined,
     },
     twitter: {
       card: "summary_large_image",
       title: article.title,
       description: article.excerpt,
+      images: article.image
+        ? [`https://alltradesteel.com${article.image}`]
+        : undefined,
     },
     alternates: {
       canonical: `https://alltradesteel.com/blog/${article.slug}`,
@@ -97,6 +111,9 @@ export default async function BlogArticlePage({
     headline: article.title,
     description: article.excerpt,
     datePublished: article.date,
+    image: article.image
+      ? [`https://alltradesteel.com${article.image}`]
+      : undefined,
     author: {
       "@type": "Organization",
       name: article.author,
@@ -206,6 +223,21 @@ export default async function BlogArticlePage({
             <ArrowLeft size={14} />
             Volver al blog
           </Link>
+
+          {/* Hero image */}
+          {article.image && (
+            <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden mb-8 border border-border">
+              <Image
+                src={article.image}
+                alt={article.title}
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 920px"
+                priority
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/10 to-transparent" />
+            </div>
+          )}
 
           {/* Article header */}
           <header className="mb-10">
