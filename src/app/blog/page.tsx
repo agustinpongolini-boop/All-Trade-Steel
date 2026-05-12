@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { getPublishedArticles } from "@/lib/articles";
 import { Clock, ArrowRight } from "lucide-react";
 
@@ -27,12 +28,25 @@ export default function BlogPage() {
               href={`/blog/${article.slug}`}
               className="group block bg-card border border-border rounded-2xl overflow-hidden hover:border-accent/40 transition-all duration-300"
             >
-              {/* Image placeholder */}
-              <div className="h-44 bg-darker flex items-center justify-center border-b border-border">
-                <span className="text-body/20 font-heading text-sm">
-                  {article.category}
-                </span>
-              </div>
+              {/* Cover image */}
+              {article.image ? (
+                <div className="relative h-48 overflow-hidden border-b border-border">
+                  <Image
+                    src={article.image}
+                    alt={article.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-dark/70 via-dark/20 to-transparent" />
+                </div>
+              ) : (
+                <div className="h-48 bg-darker flex items-center justify-center border-b border-border">
+                  <span className="text-body/20 font-heading text-sm">
+                    {article.category}
+                  </span>
+                </div>
+              )}
 
               {/* Content */}
               <div className="p-6">
